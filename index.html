@@ -1,0 +1,819 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="cyan">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Yadagiri Narender — B.Tech CSE Student & Full-Stack Developer</title>
+  <meta name="description" content="Personal portfolio of Yadagiri Narender, B.Tech Computer Science Engineering student specializing in MERN Stack, Python, Data Structures, Algorithms, and AI technologies.">
+  
+  <!-- Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500;700&family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Lucide Icons -->
+  <script src="https://unpkg.com/lucide@latest"></script>
+  
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- Ambient Animated Background Canvas -->
+  <canvas id="bg-canvas"></canvas>
+  <div class="glow-orb orb-1"></div>
+  <div class="glow-orb orb-2"></div>
+
+  <!-- Navigation Bar -->
+  <header class="navbar" id="navbar">
+    <div class="nav-container">
+      <a href="#hero" class="nav-logo">
+        <span class="logo-icon">&lt;/&gt;</span>
+        <span class="logo-text">Yadagiri<span class="highlight">.dev</span></span>
+      </a>
+
+      <nav class="nav-menu" id="nav-menu">
+        <a href="#about" class="nav-link">About</a>
+        <a href="#skills" class="nav-link">Skills</a>
+        <a href="#projects" class="nav-link">Projects</a>
+        <a href="#experience" class="nav-link">Experience</a>
+        <a href="#certifications" class="nav-link">Certifications</a>
+        <a href="#contact" class="nav-link">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <!-- Accent Theme Customizer Switcher -->
+        <div class="theme-customizer">
+          <button class="theme-btn" id="theme-toggle-btn" title="Customize Accent Theme">
+            <i data-lucide="palette"></i>
+          </button>
+          <div class="theme-dropdown" id="theme-dropdown">
+            <span class="dropdown-title">Choose Accent Theme</span>
+            <div class="color-options">
+              <button class="color-dot active" data-color="cyan" style="background: #00f2fe;" title="Electric Cyan"></button>
+              <button class="color-dot" data-color="violet" style="background: #8a2be2;" title="Violet Glow"></button>
+              <button class="color-dot" data-color="emerald" style="background: #00ff87;" title="Emerald Neon"></button>
+              <button class="color-dot" data-color="amber" style="background: #ffaa00;" title="Sunset Amber"></button>
+            </div>
+          </div>
+        </div>
+
+        <button class="btn btn-outline nav-btn" id="open-resume-btn">
+          <i data-lucide="file-text"></i> Resume
+        </button>
+
+        <button class="hamburger" id="hamburger" aria-label="Toggle Navigation">
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main Content Wrap -->
+  <main>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="hero">
+      <div class="hero-container">
+        <div class="hero-content">
+          <div class="availability-badge">
+            <span class="pulse-dot"></span> Open for Full-Stack, Web & AI Roles
+          </div>
+          
+          <h1 class="hero-title">
+            Hi, I'm <span class="text-gradient">Yadagiri Narender</span><br>
+            <span class="typed-wrap"><span class="typed-text"></span><span class="cursor">&nbsp;</span></span>
+          </h1>
+
+          <p class="hero-description">
+            B.Tech Computer Science Engineering student with strong foundations in Data Structures, Algorithms, MERN stack, Python, and backend engineering. Building scalable web solutions to solve real-world problems.
+          </p>
+
+          <div class="hero-buttons">
+            <a href="#projects" class="btn btn-primary">
+              View Projects <i data-lucide="arrow-right"></i>
+            </a>
+            <a href="#contact" class="btn btn-glass">
+              Get In Touch <i data-lucide="mail"></i>
+            </a>
+          </div>
+
+          <div class="social-links">
+            <a href="https://github.com/Yadagiri-Narender" target="_blank" rel="noopener" class="social-icon" title="GitHub">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 22v-4a4.8 4.8 0 0 0-1-3.5c3 0 6-2 6-5.5.08-1.25-.27-2.48-1-3.5.28-1.15.28-2.35 0-3.5 0 0-1 0-3 1.5-2.64-.5-5.36-.5-8 0C6 2 5 2 5 2c-.3 1.15-.3 2.35 0 3.5A5.403 5.403 0 0 0 4 9c0 3.5 3 5.5 6 5.5-.39.49-.68 1.05-.85 1.65-.17.6-.22 1.23-.15 1.85v4"></path><path d="M9 18c-4.51 2-5-2-7-2"></path></svg>
+            </a>
+            <a href="https://www.linkedin.com/in/yadagiri-narender/" target="_blank" rel="noopener" class="social-icon" title="LinkedIn">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 8a6 6 0 0 1 6 6v7h-4v-7a2 2 0 0 0-2-2 2 2 0 0 0-2 2v7h-4v-7a6 6 0 0 1 6-6z"></path><rect x="2" y="9" width="4" height="12"></rect><circle cx="4" cy="4" r="2"></circle></svg>
+            </a>
+            <a href="mailto:narenderyadagiri39@gmail.com" class="social-icon" title="Email">
+              <i data-lucide="mail"></i>
+            </a>
+            <a href="tel:+916301652639" class="social-icon" title="Phone">
+              <i data-lucide="phone"></i>
+            </a>
+          </div>
+        </div>
+
+        <div class="hero-visual">
+          <div class="avatar-card-wrapper">
+            <div class="avatar-card">
+              <img src="assets/profile.jpg" alt="Yadagiri Narender Profile" class="avatar-img">
+              <div class="avatar-glow"></div>
+            </div>
+            
+            <div class="floating-badge badge-1">
+              <i data-lucide="graduation-cap" class="badge-icon"></i>
+              <div class="badge-text">
+                <strong>B.Tech CSE</strong>
+                <span>2022 — 2026</span>
+              </div>
+            </div>
+
+            <div class="floating-badge badge-2">
+              <i data-lucide="code-2" class="badge-icon"></i>
+              <div class="badge-text">
+                <strong>MERN & AI</strong>
+                <span>Developer & Intern</span>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Stats Quick Counter -->
+    <section class="stats-section">
+      <div class="stats-container grid-4">
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="3">0</h3>
+          <p class="stat-label">Full Projects</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="3">0</h3>
+          <p class="stat-label">Internships & Training</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="4">0</h3>
+          <p class="stat-label">Professional Certifications</p>
+        </div>
+        <div class="stat-card">
+          <h3 class="stat-number" data-target="100">0</h3>
+          <p class="stat-label">SSC Score (%)</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- About Me Section -->
+    <section class="section about-section" id="about">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">GET TO KNOW ME</span>
+          <h2 class="section-title">About Me</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="about-grid">
+          <div class="about-bio">
+            <p class="bio-lead">
+              I am a <strong>B.Tech Computer Science Engineering</strong> student at JNTUH University College of Engineering Manthani (2022–2026), passionate about software engineering and modern web development.
+            </p>
+            <p class="bio-body">
+              With solid foundations in Data Structures, Algorithms, DBMS, Operating Systems, and Computer Networks, I bring hands-on experience in Python, JavaScript, and C. I specialize in building scalable web platforms with the MERN stack and Node.js/Express backend microservices.
+            </p>
+
+            <!-- Bio Tabs -->
+            <div class="bio-tabs-header">
+              <button class="bio-tab active" data-tab="philosophy">Philosophy</button>
+              <button class="bio-tab" data-tab="education">Education</button>
+              <button class="bio-tab" data-tab="tooling">Tech Stack</button>
+            </div>
+
+            <div class="bio-tab-content active" id="tab-philosophy">
+              <ul>
+                <li><i data-lucide="check-circle-2"></i> <strong>Solid CS Fundamentals:</strong> Deep emphasis on Data Structures, Algorithms, and system concepts to write efficient code.</li>
+                <li><i data-lucide="check-circle-2"></i> <strong>Scalable Backend & APIs:</strong> Building modular, secure REST APIs with Node.js, Express, Flask, and SQLite/MongoDB.</li>
+                <li><i data-lucide="check-circle-2"></i> <strong>Continuous Learning:</strong> Hands-on exploration in AI, machine learning data pipelines, and cloud technologies.</li>
+              </ul>
+            </div>
+
+            <div class="bio-tab-content" id="tab-education">
+              <ul>
+                <li><i data-lucide="award"></i> <strong>B.Tech in Computer Science and Engineering</strong> — JNTUH University College of Engineering Manthani (2022 — 2026)</li>
+                <li><i data-lucide="award"></i> <strong>Intermediate (MPC) — 80%</strong> — Telangana State Model School and Govt Junior College (2020 — 2022)</li>
+                <li><i data-lucide="award"></i> <strong>SSC — 100%</strong> — Telangana State Model School (2019 — 2020)</li>
+              </ul>
+            </div>
+
+            <div class="bio-tab-content" id="tab-tooling">
+              <p>My daily toolkit includes Python, JavaScript, C, Java, React.js, Node.js, Express.js, Flask, SQLite, MySQL, MongoDB, Git/GitHub, VS Code, Tableau, Power BI, and Jupyter Notebook.</p>
+            </div>
+          </div>
+
+          <div class="about-cards-col">
+            <div class="feature-card">
+              <div class="feature-icon"><i data-lucide="layout"></i></div>
+              <h3>Full-Stack & MERN Stack</h3>
+              <p>React.js frontend development, Node.js & Express APIs, MongoDB schema design, state management, and modern responsive UI styling.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i data-lucide="server"></i></div>
+              <h3>Core CS & Backend Logic</h3>
+              <p>Data Structures & Algorithms, DBMS query optimization (MySQL, SQLite), OOPs principles, Operating Systems, and Computer Networks.</p>
+            </div>
+
+            <div class="feature-card">
+              <div class="feature-icon"><i data-lucide="cpu"></i></div>
+              <h3>AI, Data & Cloud Explorations</h3>
+              <p>Data preprocessing & visualization with NumPy, Pandas, Matplotlib, cloud deployment workflows, and AI mini-project implementations.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="section skills-section" id="skills">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">MY CAPABILITIES</span>
+          <h2 class="section-title">Technical Skills</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="skills-wrapper">
+          <div class="skills-category">
+            <h3 class="category-title"><i data-lucide="code"></i> Languages & Frameworks</h3>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Python & Data Analysis (NumPy, Pandas)</span>
+                <span>90%</span>
+              </div>
+              <div class="progress-bg"><div class="progress-fill" style="width: 90%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>JavaScript (ES6+) & React.js</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bg"><div class="progress-fill" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Node.js / Express.js / Flask</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bg"><div class="progress-fill" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>C / Java Programming</span>
+                <span>80%</span>
+              </div>
+              <div class="progress-bg"><div class="progress-fill" style="width: 80%;"></div></div>
+            </div>
+          </div>
+
+          <div class="skills-category">
+            <h3 class="category-title"><i data-lucide="database"></i> Core CS, Databases & Tools</h3>
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Data Structures & Algorithms (DSA)</span>
+                <span>88%</span>
+              </div>
+              <div class="progress-bg"><div class="progress-fill" style="width: 88%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>DBMS & SQL (MySQL, SQLite, MongoDB)</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bg"><div class="progress-fill" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Operating Systems, CN & OOPs</span>
+                <span>85%</span>
+              </div>
+              <div class="progress-bg"><div class="progress-fill" style="width: 85%;"></div></div>
+            </div>
+
+            <div class="skill-item">
+              <div class="skill-info">
+                <span>Git, GitHub, Power BI & Tableau</span>
+                <span>82%</span>
+              </div>
+              <div class="progress-bg"><div class="progress-fill" style="width: 82%;"></div></div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tech Badges Cloud -->
+        <div class="tech-cloud">
+          <span class="tech-chip"><i data-lucide="terminal"></i> Python</span>
+          <span class="tech-chip"><i data-lucide="code"></i> C</span>
+          <span class="tech-chip"><i data-lucide="cpu"></i> Java</span>
+          <span class="tech-chip"><i data-lucide="globe"></i> JavaScript</span>
+          <span class="tech-chip"><i data-lucide="layout"></i> React.js</span>
+          <span class="tech-chip"><i data-lucide="server"></i> Node.js</span>
+          <span class="tech-chip"><i data-lucide="box"></i> Express.js</span>
+          <span class="tech-chip"><i data-lucide="zap"></i> Flask</span>
+          <span class="tech-chip"><i data-lucide="database"></i> MySQL</span>
+          <span class="tech-chip"><i data-lucide="database"></i> SQLite</span>
+          <span class="tech-chip"><i data-lucide="database"></i> MongoDB</span>
+          <span class="tech-chip"><i data-lucide="git-branch"></i> Git & GitHub</span>
+          <span class="tech-chip"><i data-lucide="bar-chart-2"></i> Power BI & Tableau</span>
+          <span class="tech-chip"><i data-lucide="book-open"></i> Jupyter Notebook</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Showcase Section -->
+    <section class="section projects-section" id="projects">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">FEATURED WORK</span>
+          <h2 class="section-title">Projects</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <!-- Filter Controls -->
+        <div class="filter-bar">
+          <button class="filter-btn active" data-filter="all">All Projects</button>
+          <button class="filter-btn" data-filter="backend">Backend & Node.js</button>
+          <button class="filter-btn" data-filter="mern">MERN Stack</button>
+          <button class="filter-btn" data-filter="python">Python & Flask</button>
+        </div>
+
+        <!-- Projects Grid -->
+        <div class="projects-grid" id="projects-grid">
+          
+          <!-- Project 1 -->
+          <div class="project-card" data-category="backend">
+            <div class="project-thumb">
+              <img src="assets/project1.png" alt="Online Event Booking System">
+              <div class="project-overlay">
+                <button class="btn btn-sm view-details-btn" data-project="project1">
+                  <i data-lucide="eye"></i> Quick View
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-tag">Backend</span>
+                <span class="project-tag">Node.js / SQLite</span>
+              </div>
+              <h3 class="project-title">Online Event Booking & Management System</h3>
+              <p class="project-desc">
+                Backend-driven event booking system featuring secure authentication, role-based access, RESTful APIs, and optimized SQLite database queries.
+              </p>
+              <div class="project-tech">
+                <span>Node.js</span>
+                <span>Express.js</span>
+                <span>SQLite</span>
+                <span>JavaScript</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="p-link" title="Live Preview" onclick="event.preventDefault(); openProjectModal('project1')"><i data-lucide="external-link"></i> Quick Details</a>
+                <a href="https://github.com/Yadagiri-Narender" target="_blank" class="p-link" title="View GitHub Profile"><i data-lucide="code-2"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 2 -->
+          <div class="project-card" data-category="mern">
+            <div class="project-thumb">
+              <img src="assets/project2.png" alt="Collaborative Student Platform">
+              <div class="project-overlay">
+                <button class="btn btn-sm view-details-btn" data-project="project2">
+                  <i data-lucide="eye"></i> Quick View
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-tag">Full-Stack</span>
+                <span class="project-tag">MERN Stack</span>
+              </div>
+              <h3 class="project-title">Collaborative Student Learning & Skill Management</h3>
+              <p class="project-desc">
+                Full-stack MERN platform for peer student collaboration, skill progress tracking, and structured MongoDB content management.
+              </p>
+              <div class="project-tech">
+                <span>MongoDB</span>
+                <span>Express.js</span>
+                <span>React.js</span>
+                <span>Node.js</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="p-link" onclick="event.preventDefault(); openProjectModal('project2')"><i data-lucide="external-link"></i> Quick Details</a>
+                <a href="https://github.com/Yadagiri-Narender" target="_blank" class="p-link"><i data-lucide="code-2"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+          <!-- Project 3 -->
+          <div class="project-card" data-category="python">
+            <div class="project-thumb">
+              <img src="assets/project3.png" alt="Portfolio Website">
+              <div class="project-overlay">
+                <button class="btn btn-sm view-details-btn" data-project="project3">
+                  <i data-lucide="eye"></i> Quick View
+                </button>
+              </div>
+            </div>
+            <div class="project-info">
+              <div class="project-meta">
+                <span class="project-tag">Web Development</span>
+                <span class="project-tag">Flask / JS</span>
+              </div>
+              <h3 class="project-title">Personal Portfolio Website</h3>
+              <p class="project-desc">
+                Modern responsive UI with custom interactive glassmorphism, dynamic accent theme switching, and Flask backend handling for SDLC best practices.
+              </p>
+              <div class="project-tech">
+                <span>HTML5</span>
+                <span>CSS3</span>
+                <span>JavaScript</span>
+                <span>Flask</span>
+              </div>
+              <div class="project-links">
+                <a href="#" class="p-link" onclick="event.preventDefault(); openProjectModal('project3')"><i data-lucide="external-link"></i> Quick Details</a>
+                <a href="https://github.com/Yadagiri-Narender" target="_blank" class="p-link"><i data-lucide="code-2"></i> GitHub</a>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+    </section>
+
+    <!-- Experience & Training Timeline Section -->
+    <section class="section experience-section" id="experience">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">CAREER JOURNEY</span>
+          <h2 class="section-title">Training & Experience</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="timeline">
+          <!-- Item 1 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i data-lucide="briefcase"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="role-title">TCS iON Job Qualifier-GET IT</h3>
+                <span class="company-name">Industry Oriented Program</span>
+                <span class="timeline-date">2025</span>
+              </div>
+              <p class="role-description">
+                Comprehensive industry readiness program focused on core computer science subjects, algorithmic problem solving, and modern web application development.
+              </p>
+              <ul class="role-bullets">
+                <li>Strengthened core CS fundamentals: Data Structures, DBMS, OS, Networking, and Software Engineering.</li>
+                <li>Improved problem-solving skills through C programming and algorithm analysis.</li>
+                <li>Applied OOP concepts using Python and built foundational understanding of Web Technologies.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 2 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i data-lucide="brain"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="role-title">Applied AI Intern</h3>
+                <span class="company-name">CSRBOX Foundation — AICTE & IBM SkillsBuild</span>
+                <span class="timeline-date">Dec 2025 — Jan 2026</span>
+              </div>
+              <p class="role-description">
+                Hands-on internship working on real-world artificial intelligence challenges and data science tools.
+              </p>
+              <ul class="role-bullets">
+                <li>Worked on AI-based problem statements involving data preprocessing, visualization, and model evaluation.</li>
+                <li>Utilized Python libraries (NumPy, Pandas, Matplotlib) for data-driven insights.</li>
+              </ul>
+            </div>
+          </div>
+
+          <!-- Item 3 -->
+          <div class="timeline-item">
+            <div class="timeline-dot"><i data-lucide="cloud"></i></div>
+            <div class="timeline-content">
+              <div class="timeline-header">
+                <h3 class="role-title">AI & Cloud Technology Intern</h3>
+                <span class="company-name">Edunet Foundation — AICTE & IBM SkillsBuild</span>
+                <span class="timeline-date">Sep 2025 — Oct 2025</span>
+              </div>
+              <p class="role-description">
+                Gained practical exposure to cloud computing infrastructures, scalable microservices, and AI workflows.
+              </p>
+              <ul class="role-bullets">
+                <li>Explored AI fundamentals and cloud computing concepts with practical mini-project implementation.</li>
+                <li>Understood scalable application workflows and cloud deployment basics.</li>
+              </ul>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section class="section certifications-section" id="certifications">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">ACHIEVEMENTS</span>
+          <h2 class="section-title">Certifications</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="about-cards-col" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); gap: 20px;">
+          <div class="feature-card">
+            <div class="feature-icon"><i data-lucide="award"></i></div>
+            <h3>HackerRank</h3>
+            <p>Problem Solving & Python Certifications</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon"><i data-lucide="shield-check"></i></div>
+            <h3>Cisco Networking Academy</h3>
+            <p>Python Essentials Certification</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon"><i data-lucide="cpu"></i></div>
+            <h3>IBM SkillsBuild</h3>
+            <p>Machine Learning & Deep Learning Certifications</p>
+          </div>
+
+          <div class="feature-card">
+            <div class="feature-icon"><i data-lucide="cloud"></i></div>
+            <h3>AWS</h3>
+            <p>AWS Technical Essentials Certification</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Form Section -->
+    <section class="section contact-section" id="contact">
+      <div class="section-container">
+        <div class="section-header">
+          <span class="section-subtitle">LET'S CONNECT</span>
+          <h2 class="section-title">Get In Touch</h2>
+          <div class="title-bar"></div>
+        </div>
+
+        <div class="contact-grid">
+          <div class="contact-info-card">
+            <h3>Let's build something impactful together</h3>
+            <p>I am actively seeking software development roles, internships, and collaborative project opportunities.</p>
+            
+            <div class="info-details">
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="mail"></i></div>
+                <div>
+                  <strong>Email</strong>
+                  <p><a href="mailto:narenderyadagiri39@gmail.com">narenderyadagiri39@gmail.com</a></p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="phone"></i></div>
+                <div>
+                  <strong>Mobile No.</strong>
+                  <p><a href="tel:+916301652639">+91 6301652639</a></p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="linkedin"></i></div>
+                <div>
+                  <strong>LinkedIn</strong>
+                  <p><a href="https://www.linkedin.com/in/yadagiri-narender/" target="_blank" rel="noopener">linkedin.com/in/yadagiri-narender</a></p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="github"></i></div>
+                <div>
+                  <strong>GitHub</strong>
+                  <p><a href="https://github.com/Yadagiri-Narender" target="_blank" rel="noopener">github.com/Yadagiri-Narender</a></p>
+                </div>
+              </div>
+
+              <div class="info-item">
+                <div class="info-icon"><i data-lucide="map-pin"></i></div>
+                <div>
+                  <strong>Location</strong>
+                  <p>Telangana, India (JNTUH Manthani)</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <form class="contact-form" id="contact-form">
+            <div class="form-group">
+              <label for="name">Your Name</label>
+              <input type="text" id="name" name="name" placeholder="Your Full Name" required>
+            </div>
+
+            <div class="form-group">
+              <label for="email">Email Address</label>
+              <input type="email" id="email" name="email" placeholder="yourname@example.com" required>
+            </div>
+
+            <div class="form-group">
+              <label for="subject">Subject</label>
+              <input type="text" id="subject" name="subject" placeholder="Job Opportunity / Project Collaboration" required>
+            </div>
+
+            <div class="form-group">
+              <label for="message">Message</label>
+              <textarea id="message" name="message" rows="5" placeholder="Hi Yadagiri, I'd like to discuss an opportunity..." required></textarea>
+            </div>
+
+            <button type="submit" class="btn btn-primary btn-block" id="submit-btn">
+              <span>Send Message</span> <i data-lucide="send"></i>
+            </button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="footer-container">
+      <div class="footer-left">
+        <a href="#hero" class="nav-logo">
+          <span class="logo-icon">&lt;/&gt;</span>
+          <span class="logo-text">Yadagiri<span class="highlight">.dev</span></span>
+        </a>
+        <p>&copy; 2026 Yadagiri Narender. Built with passion, modern Web standards & CSS Magic.</p>
+      </div>
+      
+      <button class="back-to-top" id="back-to-top" title="Back to Top">
+        <i data-lucide="arrow-up"></i>
+      </button>
+    </div>
+  </footer>
+
+  <!-- Toast Notification Container -->
+  <div class="toast-container" id="toast-container"></div>
+
+  <!-- Interactive Project Detail Modal -->
+  <div class="modal-backdrop" id="project-modal">
+    <div class="modal-card">
+      <button class="modal-close" id="modal-close"><i data-lucide="x"></i></button>
+      <div class="modal-body" id="modal-body-content">
+        <!-- Content injected dynamically via script.js -->
+      </div>
+    </div>
+  </div>
+
+  <!-- Interactive Resume Preview Modal -->
+  <div class="modal-backdrop" id="resume-modal">
+    <div class="modal-card resume-modal-card">
+      <div class="resume-modal-header">
+        <h2>Yadagiri Narender — Resume</h2>
+        <div class="resume-actions">
+          <button class="btn btn-sm btn-outline" id="print-resume-btn"><i data-lucide="printer"></i> Print / Save PDF</button>
+          <button class="modal-close-inline" id="resume-close"><i data-lucide="x"></i></button>
+        </div>
+      </div>
+      <div class="resume-preview-body" id="resume-preview-content">
+        <header class="r-header">
+          <h1>YADAGIRI NARENDER</h1>
+          <p class="r-subtitle">B.Tech Computer Science Engineering Student | MERN Stack & Python Developer</p>
+          <p class="r-contact">+91 6301652639 | narenderyadagiri39@gmail.com | linkedin.com/in/yadagiri-narender | github.com/Yadagiri-Narender</p>
+        </header>
+
+        <section class="r-section">
+          <h3>PROFESSIONAL SUMMARY</h3>
+          <p>B.Tech Computer Science Engineering student with strong foundations in Data Structures, Algorithms, and core computer science subjects including DBMS, OS, and Computer Networks. Proficient in Python, JavaScript, and C with hands-on experience developing scalable web applications using MERN stack and backend technologies like Node.js and Express. Passionate about solving real-world problems through software development & continuous learning in emerging technologies.</p>
+        </section>
+
+        <section class="r-section">
+          <h3>EDUCATION</h3>
+          <div class="r-item">
+            <div class="r-flex">
+              <strong>B.Tech in Computer Science and Engineering</strong>
+              <span>2022 — 2026</span>
+            </div>
+            <p><em>JNTUH University College of Engineering Manthani</em></p>
+          </div>
+          <div class="r-item">
+            <div class="r-flex">
+              <strong>Intermediate (MPC) — 80%</strong>
+              <span>2020 — 2022</span>
+            </div>
+            <p><em>Telangana State Model School and Govt Junior College</em></p>
+          </div>
+          <div class="r-item">
+            <div class="r-flex">
+              <strong>SSC — 100%</strong>
+              <span>2019 — 2020</span>
+            </div>
+            <p><em>Telangana State Model School</em></p>
+          </div>
+        </section>
+
+        <section class="r-section">
+          <h3>TRAINING AND EXPERIENCE</h3>
+          <div class="r-item">
+            <div class="r-flex">
+              <strong>TCS iON Job Qualifier-GET IT — Industry Oriented Program</strong>
+              <span>2025</span>
+            </div>
+            <ul>
+              <li>Strengthened core CS fundamentals: Data Structures, DBMS, OS, Networking, and Software Engineering.</li>
+              <li>Improved problem-solving skills through C programming and algorithm analysis.</li>
+              <li>Applied OOP concepts using Python and built foundational understanding of Web Technologies.</li>
+            </ul>
+          </div>
+
+          <div class="r-item">
+            <div class="r-flex">
+              <strong>Applied Ai Intern — CSRBOX Foundation (AICTE & IBM SkillsBuild)</strong>
+              <span>Dec 2025 — Jan 2026</span>
+            </div>
+            <ul>
+              <li>Worked on AI-based problem statements involving data preprocessing, visualization, and model evaluation.</li>
+              <li>Utilized Python libraries (NumPy, Pandas, Matplotlib) for data-driven insights.</li>
+            </ul>
+          </div>
+
+          <div class="r-item">
+            <div class="r-flex">
+              <strong>AI & Cloud Technology Intern — Edunet Foundation (AICTE & IBM SkillsBuild)</strong>
+              <span>Sep 2025 — Oct 2025</span>
+            </div>
+            <ul>
+              <li>Explored AI fundamentals and cloud computing concepts with practical mini-project implementation.</li>
+              <li>Understood scalable application workflows and cloud deployment basics.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="r-section">
+          <h3>PROJECTS</h3>
+          <div class="r-item">
+            <strong>Online Event Booking & Management System</strong> | <em>Node.js, Express.js, SQLite, JavaScript</em>
+            <ul>
+              <li>Designed and developed a backend-driven event booking system with secure authentication and role-based access.</li>
+              <li>Built RESTful APIs and optimized database queries, improving data retrieval efficiency.</li>
+              <li>Implemented modular architecture, validation, and error handling for scalable performance.</li>
+            </ul>
+          </div>
+          <div class="r-item">
+            <strong>Collaborative Student Learning and Skill Management System</strong> | <em>MERN</em>
+            <ul>
+              <li>Developing a full-stack platform for student collaboration, skill tracking, and content management.</li>
+              <li>Created scalable backend APIs with JWT-based authentication and structured MongoDB schema design.</li>
+              <li>Integrated Git-based version control and component-based frontend.</li>
+            </ul>
+          </div>
+          <div class="r-item">
+            <strong>Portfolio Website</strong> | <em>HTML, CSS, JavaScript, Flask</em>
+            <ul>
+              <li>Built responsive UI and implemented backend logic for form handling.</li>
+              <li>Ensured maintainable and clean code design following SDLC practices.</li>
+            </ul>
+          </div>
+        </section>
+
+        <section class="r-section">
+          <h3>TECHNICAL SKILLS</h3>
+          <p><strong>Languages:</strong> Python, C, Java, JavaScript, HTML, CSS</p>
+          <p><strong>Core CS Skills:</strong> Data Structures & Algorithms (DSA), Operating Systems (OS), Computer Networks (CN), OOPs, DBMS</p>
+          <p><strong>Frameworks:</strong> React.js, Node.js, Express.js, Flask, MERN Stack</p>
+          <p><strong>Databases:</strong> MySQL, SQLite, MongoDB</p>
+          <p><strong>Tools:</strong> Git, GitHub, MS Office, VS Code, Tableau, Power BI, Jupyter Notebook</p>
+        </section>
+
+        <section class="r-section">
+          <h3>CERTIFICATIONS</h3>
+          <ul>
+            <li>HackerRank — Problem Solving, Python</li>
+            <li>Cisco Networking Academy — Python Essentials</li>
+            <li>IBM SkillsBuild — Machine Learning, Deep Learning</li>
+            <li>AWS Technical Essentials</li>
+          </ul>
+        </section>
+      </div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
+
